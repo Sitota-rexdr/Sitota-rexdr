@@ -16,12 +16,12 @@ I'm a cybersecurity student from Ethiopia focused on understanding how systems w
 
 🛠️ Tools & Technologies
 
-Linux       ███████████████░░░
-Python      ██████░░░░░
-Networking  █████████████░░░░
-Web Security████████████░░░░
-Nmap        ██████████████░░░
-Git/GitHub  █████░░░░░░
+Linux       
+Python      
+Networking  
+Web Security
+Nmap        
+Git/GitHub 
 
 🎯 Current Focus
 
