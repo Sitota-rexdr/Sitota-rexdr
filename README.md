@@ -22,6 +22,7 @@ Networking
 Web Security
 Nmap        
 Git/GitHub 
+Project Technology (Python, OpenCV, FastAPI, YOLOv8/YOLO11, ByteTrack)
 
 🎯 Current Focus
 
