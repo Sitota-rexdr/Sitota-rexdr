@@ -17,12 +17,12 @@ I'm a cybersecurity student from Ethiopia focused on understanding how systems w
 🛠️ Tools & Technologies
 
 Linux       
--> Python
--> Networking
--> Web Security
--> Nmap
--> Git/GitHub
--> Project Technology (OpenCV, FastAPI, YOLOv8/YOLO11, ByteTrack)
+-> Python     
+-> Networking     
+-> Web Security    
+-> Nmap     
+-> Git/GitHub   
+-> Project Technology (OpenCV, FastAPI, YOLOv8/YOLO11, ByteTrack)  
 
 🎯 Current Focus
 
